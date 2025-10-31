@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/">
+        <file>log.conf</file>
+        <file>mainbars.xml</file>
+        <file>templateFull.xml</file>
+        <file>templateToolbar.xml</file>
+        <file>templateTopBar.xml</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<root>
+	<actions>
+		<item name="main"  	title="主页"  icon=""  tooltip=""/>
+		<item name="log"  	title="日志"  icon=""  tooltip=""/>
+		<item name="settings" title="设置"  icon=""  tooltip=""/>
+		<item name="user" 	title="用户"  icon=""  tooltip=""/>
+		<item name="help" 	title="帮助"  icon=""  tooltip=""/>
+	</actions>
+	<toolbar name=""  role="top"  allow=""  movable="false"  showtext="true">
+		<item action=""/>
+	</toolbar>
+	<toolbar role="main"  allow="left right top bottom"  movable="false"  showtext="true">
+		<item action=""/>
+	</toolbar>
+	<toolbar role="left"  movable="false"  showtext="true">
+		<item action=""/>
+	</toolbar>
+	<toolbar role="right"  movable="false"  showtext="true">
+		<item action=""/>
+	</toolbar>
+	<menutree role="main">
+		<item action="">
+			<item action="main"/>
+			<item action="log"/>
+			<item action="settings"/>
+		</item>
+		<item action="main"/>
+		<item action="log"/>
+		<item action="settings"/>
+	</menutree>
+	<menutree role="top">
+		<item action="main"/>
+		<item action="log"/>
+		<item action="settings"/>
+	</menutree>
+</root>

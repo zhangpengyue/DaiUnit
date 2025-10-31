@@ -1,0 +1,50 @@
+-IC:/Qt/Qt5.14.2/5.14.2/msvc2017_64/mkspecs/win32-msvc
+-IE:/DaiUnit/DaiUnit/TestDataManager
+-IE:/DaiUnit/DaiUnit/modules/components/runisys
+-IE:/DaiUnit/DaiUnit/modules/components/runisys/base
+-IE:/DaiUnit/DaiUnit/modules/components/runisys/base/login
+-IE:/DaiUnit/DaiUnit/modules/components/runisys/base/singleton
+-IE:/DaiUnit/DaiUnit/modules/components/runisys/base/shareptrmgr
+-IE:/DaiUnit/DaiUnit/modules/components/runisys/base/settings
+-IE:/DaiUnit/DaiUnit/modules/components/runisys/base/settings/gui
+-IE:/DaiUnit/DaiUnit/modules/components/runisys/base/log
+-IE:/DaiUnit/DaiUnit/modules/components/runisys/base/log/gui
+-IE:/DaiUnit/DaiUnit/modules/components/runisys/base/basegui
+-IE:/DaiUnit/DaiUnit/modules/components/runisys/base/basegui/theme
+-IE:/DaiUnit/DaiUnit/modules/components/runisys/base/basegui/apptitlebar
+-IE:/DaiUnit/DaiUnit/modules/components/runisys/base/basegui/apptitlebar/titlebar
+-IE:/DaiUnit/DaiUnit/modules/components/runisys/base/basegui/frmbars
+-IE:/DaiUnit/DaiUnit/modules/components/runisys/base/basegui/runningstate
+-IE:/DaiUnit/DaiUnit/modules/components/runisys/base/sql
+-IE:/DaiUnit/DaiUnit/modules/components/runisys/base/sql/commlib1.2_test/commlib1.2_test/dbtest/test
+-IE:/DaiUnit/DaiUnit/modules/components/runisys/base/sql/commlib1.2_test/commlib1.2_test/comm/include/comm
+-IE:/DaiUnit/DaiUnit/modules/components/runisys/base/utils
+-IE:/DaiUnit/DaiUnit/modules/components/runisys/3rdparty
+-IE:/DaiUnit/DaiUnit/modules/components/runisys/3rdparty/qtpropertybrowser
+-IE:/DaiUnit/DaiUnit/modules/components/runisys/3rdparty/easylog
+-IC:/Qt/Qt5.14.2/5.14.2/msvc2017_64/include
+-IC:/Qt/Qt5.14.2/5.14.2/msvc2017_64/include/QtWebEngineWidgets
+-IC:/Qt/Qt5.14.2/5.14.2/msvc2017_64/include/QtWebEngineCore
+-IC:/Qt/Qt5.14.2/5.14.2/msvc2017_64/include/QtQuick
+-IC:/Qt/Qt5.14.2/5.14.2/msvc2017_64/include/QtPrintSupport
+-IC:/Qt/Qt5.14.2/5.14.2/msvc2017_64/include/QtWidgets
+-IC:/Qt/Qt5.14.2/5.14.2/msvc2017_64/include/QtGui
+-IC:/Qt/Qt5.14.2/5.14.2/msvc2017_64/include/QtANGLE
+-IC:/Qt/Qt5.14.2/5.14.2/msvc2017_64/include/QtSql
+-IC:/Qt/Qt5.14.2/5.14.2/msvc2017_64/include/QtQmlModels
+-IC:/Qt/Qt5.14.2/5.14.2/msvc2017_64/include/QtWebChannel
+-IC:/Qt/Qt5.14.2/5.14.2/msvc2017_64/include/QtQml
+-IC:/Qt/Qt5.14.2/5.14.2/msvc2017_64/include/QtNetwork
+-IC:/Qt/Qt5.14.2/5.14.2/msvc2017_64/include/QtPositioning
+-IC:/Qt/Qt5.14.2/5.14.2/msvc2017_64/include/QtXml
+-IC:/Qt/Qt5.14.2/5.14.2/msvc2017_64/include/QtSerialPort
+-IC:/Qt/Qt5.14.2/5.14.2/msvc2017_64/include/QtCore
+-IC:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.40.33807\include
+-IC:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.40.33807\ATLMFC\include
+-IC:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Auxiliary\VS\include
+-IC:\Program Files (x86)\Windows Kits\10\include\10.0.22621.0\ucrt
+-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.22621.0\\um
+-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.22621.0\\shared
+-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.22621.0\\winrt
+-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.22621.0\\cppwinrt
+-IC:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\include\um

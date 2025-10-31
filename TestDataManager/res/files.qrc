@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>../confs/actions.xml</file>
+        <file>../confs/log.conf</file>
+    </qresource>
+</RCC>

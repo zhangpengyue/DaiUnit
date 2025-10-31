@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<root>
+    <actions>
+        <item name="main"  	title="主页"  icon=":/icons/main_main.png"  tooltip=""  checkable="true" checked="true" shortcut="Ctrl+F" stylesheet=""  grp="true"/>
+        <item name="log"  	title="日志"  icon=":/icons/log.png"  tooltip=""  grp="true"/>
+        <item name="settings"   title="设置"  icon=":/icons/main_config.png"  tooltip="" />
+        <item name="user" 	title="用户"  icon=":/icons/main_person.png"  tooltip=""/>
+        <item name="help" 	title="帮助"  icon=":/icons/main_help.png"  tooltip="" grp="true"/>
+        <item name="about" 	title="关于"  icon=":/icons/main_about.png"  tooltip=""/>
+        <item name="view" 	title="查看"  icon=""  tooltip="" menu="mymenu"/>
+        <item name="file" 	title="文件"  icon=":/icons/main_company.png"  tooltip=""/>
+        <item name="graphic" 	title="Graphic"  icon=""  tooltip=""   grp="true" shortcut="Ctrl+G"/>
+    </actions>
+    <titlebar height="60" iconwidth="20" iconheight="20"  titletextqss="font: 25 20pt &quot;Microsoft YaHei&quot;;"/>
+    <toolbar name="left1" role="left"  allow="left" movable="true"  showtext="false" title="左工具栏">
+        <item action="settings"/>
+        <item action="user"/>
+    </toolbar>
+    <toolbar name="right1" role="right" allow="right" movable="true"  showtext="false" iconwidth="16" iconheight="16" title="右工具栏">
+        <item action="main"/>
+        <item action="log"/>
+    </toolbar>
+    <toolbar name="main1" role="top"  allow="left right top bottom"  movable="true"  showtext="false" title="主工具栏">
+        <item action="main"/>
+        <item action="log"/>
+        <item action=""/>
+        <item action="settings"/>
+        <item action="user"/>
+        <item action="help"/>
+        <item action="view"/>
+        <item action="graphic"/>
+    </toolbar>
+    <menutree name="topbuttonmenu" role="titlebarmenu">
+        <item action="main"/>
+        <item action="log"/>
+        <item action="settings"/>
+        <item action=""/>
+        <item action="help"/>
+        <item action="about"/>
+        <item action="view">
+            <item action="user"/>
+            <item action="help"/>
+            <item action="about"/>
+        </item>
+    </menutree>
+    <menutree name="mymenu">
+        <item action="help"/>
+        <item action="about"/>
+        <item action="view">
+            <item action="user"/>
+            <item action="help"/>
+            <item action="about"/>
+        </item>
+    </menutree>
+</root>
